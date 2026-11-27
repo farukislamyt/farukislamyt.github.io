@@ -66,3 +66,13 @@
   const year = document.getElementById('year');
   year.textContent = new Date().getFullYear();
 })();
+
+
+  // Register the service worker for the static-site offline shell.
+  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/sw.js').catch(error => {
+        console.warn('Service worker registration failed:', error);
+      });
+    });
+  }
