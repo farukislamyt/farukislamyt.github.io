@@ -1,13 +1,10 @@
 {
-  "name": "Faruk Islam — Full Stack Developer",
+  "name": "Faruk Islam — Store & Warehouse Operations",
   "short_name": "Faruk Islam",
-  "description": "Full Stack Developer Portfolio",
+  "description": "Professional portfolio of Faruk Islam, Sr. Executive - Store.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#07070e",
-  "theme_color": "#6366f1",
-  "orientation": "portrait-primary",
-  "icons": [
-    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
-  ]
+  "background_color": "#f4f3ed",
+  "theme_color": "#263b32",
+  "orientation": "portrait"
 }
