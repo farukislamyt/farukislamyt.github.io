@@ -1,6 +1,6 @@
 # Faruk Islam — Professional Portfolio
 
-A responsive, static GitHub Pages portfolio built from the professional information in Faruk Islam's two-page resume.
+A responsive, static GitHub Pages portfolio built from the professional information in Faruk Islam's two-page resume. The supplied portrait is displayed in the profile card and used as the social sharing image.
 
 ## Resume-based content
 - Current position: Sr. Executive – Store, ALLEX FURNITURE (05 February 2022–Present)
@@ -16,6 +16,7 @@ A responsive, static GitHub Pages portfolio built from the professional informat
 ├── index.html
 ├── css/style.css
 ├── js/main.js
+├── assets/Faruk Islam.png
 ├── assets/favicon.svg
 ├── manifest.json
 ├── sw.js
