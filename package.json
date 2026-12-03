@@ -1,8 +1,8 @@
 {
   "name": "faruk-islam-operations-portfolio",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "private": true,
-  "description": "Professional portfolio for Faruk Islam — Store & Warehouse Operations.",
+  "description": "Resume-based professional portfolio for Faruk Islam — Sr. Executive, Store Operations.",
   "scripts": {
     "dev": "python -m http.server 8000",
     "build": "echo 'Static portfolio — no build step required'",
