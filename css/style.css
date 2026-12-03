@@ -519,3 +519,25 @@ a.contact-row:hover .contact-arrow { transform: translate(3px,-3px); }
     margin: 12mm;
   }
 }
+
+
+/* Portfolio QR code in the resume header */
+.resume-header { grid-template-columns:145px minmax(0,1fr) 88px; }
+.resume-qr { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:5px; align-self:center; }
+.resume-qr img { display:block; width:88px; height:88px; object-fit:contain; background:#fff; border:1px solid #e0e6e0; padding:3px; }
+.resume-qr span { color:#294b3b; font-size:10px; font-weight:800; letter-spacing:.04em; }
+@media(max-width:760px) {
+  .resume-header { grid-template-columns:95px minmax(0,1fr) 66px; gap:12px; }
+  .resume-qr img { width:64px; height:64px; }
+  .resume-qr span { font-size:9px; }
+}
+@media(max-width:480px) {
+  .resume-header { grid-template-columns:82px minmax(0,1fr) 58px; gap:9px; }
+  .resume-photo { width:82px; height:112px; }
+  .resume-qr img { width:56px; height:56px; }
+}
+@media print {
+  .resume-header { grid-template-columns:125px minmax(0,1fr) 78px !important; }
+  .resume-qr img { width:78px !important; height:78px !important; }
+  .resume-qr span { font-size:9px !important; }
+}
