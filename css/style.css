@@ -416,3 +416,6 @@ a.contact-row:hover .contact-arrow { transform: translate(3px,-3px); }
 @media(max-width:760px){.main-nav{max-height:75vh;overflow:auto}.resume-page-top{align-items:flex-start;flex-direction:column}.resume-sheet{padding:25px 20px}.resume-header{grid-template-columns:95px 1fr;gap:15px}.resume-photo{width:95px;height:125px}.resume-identity h2{font-size:25px}.resume-contact-grid{grid-template-columns:1fr}.resume-layout{grid-template-columns:1fr;gap:0}.resume-side-col{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}}
 @media(max-width:480px){.resume-side-col{grid-template-columns:1fr}.resume-role-row{flex-direction:column;gap:5px}}
 @media print{body{background:#fff!important}.site-header,.site-footer,.page-grain,.resume-page-top,.skip-link{display:none!important}.resume-page{max-width:none!important;padding:0!important}.resume-sheet{max-width:none!important;margin:0!important;padding:0!important;border:0!important;box-shadow:none!important}.resume-header,.resume-block,.resume-education{break-inside:avoid}.resume-layout{grid-template-columns:minmax(0,1.7fr) minmax(190px,1fr);gap:22px}.resume-photo{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4;margin:12mm}}
+
+/* Current-page resume navigation state */
+.nav-cta.active { outline: 1px solid var(--accent); outline-offset: 3px; }
