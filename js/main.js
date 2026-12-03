@@ -93,6 +93,7 @@
     competencies: ['Odoo ERP', 'Inventory control', 'Physical stock counting', 'Stock reconciliation', 'Goods receiving and inspection', 'Store documentation', 'Material distribution', 'Staff supervision', 'Inventory reporting'],
     role: 'Sr. Executive – Store',
     company: 'ALLEX FURNITURE',
+    companyAddress: 'Hazi Abdul Hamid Road, Est Podordiya, North Badda, Dhaka-1212',
     period: '05 February 2022 – Present',
     experience: [
       'Manage day-to-day store operations covering raw materials and finished goods.',
@@ -118,6 +119,7 @@
       { title: 'Administrative & collaboration', detail: 'Data entry and documentation; internet research and online tools; email communication; social media management; team collaboration.' }
     ],
     career: 'Seeking full-time, mid-level opportunities in Store Operations, Inventory Control, Warehouse Management, or Manufacturing in Dhaka, Bangladesh.',
+    nationality: 'Bangladeshi',
     links: [
       { label: 'Facebook', url: 'https://www.facebook.com/FarukislamYT/' },
       { label: 'YouTube', url: 'https://www.youtube.com/@FarukislamYT' },
@@ -163,6 +165,7 @@
     const work = addResumeSection(resumePreview, 'Professional experience');
     work.appendChild(makeNode('p', 'resume-doc-role', resumeData.role + ' | ' + resumeData.company));
     work.appendChild(makeNode('p', 'resume-doc-meta', resumeData.period));
+    work.appendChild(makeNode('p', 'resume-doc-meta', resumeData.companyAddress));
     const duties = document.createElement('ul');
     resumeData.experience.forEach(item => duties.appendChild(makeNode('li', '', item)));
     work.appendChild(duties);
@@ -189,6 +192,9 @@
 
     const career = addResumeSection(resumePreview, 'Career preferences');
     career.appendChild(makeNode('p', '', resumeData.career));
+
+    const personal = addResumeSection(resumePreview, 'Additional information');
+    personal.appendChild(makeNode('p', '', 'Nationality: ' + resumeData.nationality));
 
     const online = addResumeSection(resumePreview, 'Online profiles');
     const links = makeNode('div', 'resume-doc-links');
