@@ -1,4 +1,4 @@
-const CACHE_NAME = 'faruk-operations-portfolio-v1';
+const CACHE_NAME = 'faruk-operations-portfolio-v2';
 const CORE_ASSETS = ['/', '/index.html', '/css/style.css', '/js/main.js', '/manifest.json', '/assets/favicon.svg'];
 
 self.addEventListener('install', event => {
