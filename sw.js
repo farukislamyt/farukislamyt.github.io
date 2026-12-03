@@ -1,5 +1,5 @@
-const CACHE_NAME = 'faruk-operations-portfolio-v5';
-const CORE_ASSETS = ['/', '/index.html', '/css/style.css', '/js/main.js', '/manifest.json', '/assets/favicon.svg', '/assets/Faruk%20Islam.png'];
+const CACHE_NAME = 'faruk-operations-portfolio-v6';
+const CORE_ASSETS = ['/', '/index.html', '/css/style.css', '/js/main.js', '/manifest.json', '/assets/favicon.svg', '/assets/logo.svg', '/assets/Faruk%20Islam.png'];
 
 self.addEventListener('install', event => {
   event.waitUntil(
