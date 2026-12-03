@@ -802,3 +802,62 @@ a.contact-row:hover .contact-arrow { transform: translate(3px,-3px); }
  .resume-page .resume-page-footer{margin-top:auto!important}
  *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
 }
+
+
+/* v16 quality pass: accessibility, resilient layout and balanced resume pagination */
+:where(a,button,input,select,textarea,[tabindex]):focus-visible{
+  outline:3px solid var(--accent);outline-offset:3px;border-radius:4px;
+}
+html{scrollbar-gutter:stable}
+img,svg{max-width:100%}
+main{min-width:0}
+.section-shell>*{min-width:0}
+body{overflow-wrap:break-word}
+@media(max-width:1000px){
+  .nav-wrap{min-width:0;padding-inline:22px}
+  .main-nav{z-index:60}
+  .hero{min-height:0}
+}
+@media(max-width:700px){
+  .section-shell{padding-left:20px;padding-right:20px}
+  .nav-wrap{height:72px;padding-inline:18px}
+  .main-nav{top:71px;left:0;right:0;padding-inline:20px}
+  .hero{padding-top:58px}
+  .hero-meta{align-items:flex-start}
+  .home-stat{min-width:0}
+  .home-career-card,.home-contact{min-width:0}
+}
+@media(max-width:360px){
+  .brand-name{font-size:14px}
+  .nav-actions{gap:8px}
+  .theme-toggle,.menu-toggle{width:35px;height:35px}
+  .hero h1{font-size:64px}
+  .identity-flow{gap:4px}
+  .identity-flow>div{font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .reveal{opacity:1!important;transform:none!important}
+}
+/* Print: keep the two-page resume readable and predictable */
+.resume-page-two{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  align-content:stretch;column-gap:10mm;row-gap:0;
+}
+.resume-page-two>.resume-continuation,
+.resume-page-two>.resume-page-label,
+.resume-page-two>.resume-page-footer{grid-column:1/-1}
+.resume-page-two>.resume-block{min-width:0;margin-bottom:5mm}
+.resume-page-two>.resume-block:nth-of-type(5),
+.resume-page-two>.resume-block:nth-of-type(6){grid-column:1/-1}
+.resume-page-two .resume-education{grid-template-columns:minmax(0,1fr) auto}
+@media(max-width:760px){
+  .resume-page-two{display:flex;flex-direction:column}
+}
+@media print{
+  .resume-page-two{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;column-gap:10mm!important;min-height:277mm!important;height:auto!important}
+  .resume-page-two>.resume-continuation,.resume-page-two>.resume-page-label,.resume-page-two>.resume-page-footer{grid-column:1/-1!important}
+  .resume-page-two>.resume-block:nth-of-type(5),.resume-page-two>.resume-block:nth-of-type(6){grid-column:1/-1!important}
+  .resume-page .resume-sheet{min-height:277mm!important}
+}
