@@ -6,5 +6,13 @@
   "display": "standalone",
   "background_color": "#f4f3ed",
   "theme_color": "#263b32",
-  "orientation": "portrait"
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
 }
