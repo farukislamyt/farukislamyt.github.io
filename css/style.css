@@ -44,7 +44,7 @@ button { font: inherit; }
 .site-header { position: sticky; top: 0; z-index: 50; background: var(--nav-bg); border-bottom: 1px solid var(--line); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); }
 .nav-wrap { max-width: var(--max); margin: auto; padding: 0 30px; height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
 .brand { display: inline-flex; align-items: center; gap: 11px; flex-shrink: 0; }
-.brand-mark { width: 37px; height: 37px; display: grid; place-items: center; border: 1px solid var(--ink); border-radius: 50%; font: 800 12px var(--font-head); letter-spacing: -.08em; }
+.brand-logo { display: block; width: 48px; height: 37px; object-fit: contain; flex: 0 0 auto; }
 .brand-name, .footer-brand { font: 800 16px var(--font-head); letter-spacing: -.045em; }
 .brand-period, .footer-brand span { color: var(--accent); }
 .main-nav { display: flex; align-items: center; gap: clamp(16px,2.4vw,34px); margin-left: auto; }
