@@ -541,3 +541,14 @@ a.contact-row:hover .contact-arrow { transform: translate(3px,-3px); }
   .resume-qr img { width:78px !important; height:78px !important; }
   .resume-qr span { font-size:9px !important; }
 }
+
+
+/* Certification section */
+.certification-section { margin-top:72px; padding-top:34px; border-top:1px solid var(--line); }
+.certification-card { display:flex; align-items:flex-start; gap:18px; max-width:680px; margin-top:24px; padding:24px; border:1px solid var(--line); border-radius:18px; background:var(--surface); }
+.certification-mark { display:grid; place-items:center; flex:0 0 42px; width:42px; height:42px; border-radius:50%; background:var(--accent-soft); color:var(--accent); font-size:22px; font-weight:800; }
+.certification-card h3 { margin:0 0 5px; font-size:18px; color:var(--text); }
+.certification-card p { margin:4px 0; color:var(--muted); }
+.certification-card .certification-type { color:var(--text); font-weight:700; }
+.certification-date { display:inline-block; margin-top:8px; color:var(--accent); font-size:12px; font-weight:800; }
+@media print { .certification-section { display:none!important; } }
