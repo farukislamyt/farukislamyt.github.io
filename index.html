@@ -93,7 +93,7 @@
           <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.8"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
           <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 15.2A8.6 8.6 0 0 1 8.8 3.6 8.7 8.7 0 1 0 20.4 15.2Z"/></svg>
         </button>
-        <a class="nav-cta" href="#contact">Let’s connect <span aria-hidden="true">↗</span></a>
+        <button class="nav-cta" id="open-resume-nav" type="button">View resume <span aria-hidden="true">↗</span></button>
         <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
           <span></span><span></span>
         </button>
@@ -111,6 +111,7 @@
         <div class="hero-actions">
           <a class="button button-primary" href="#experience">Explore experience <span aria-hidden="true">↓</span></a>
           <a class="button button-secondary" href="mailto:kmfarukislam@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+          <button class="button button-resume" id="open-resume-hero" type="button">View resume <span aria-hidden="true">↗</span></button>
         </div>
         <div class="hero-meta">
           <span><i class="meta-pin" aria-hidden="true"></i> Dhaka, Bangladesh</span>
@@ -122,7 +123,7 @@
       <aside class="hero-aside reveal reveal-delay" aria-label="Professional focus">
         <div class="identity-card">
           <div class="card-topline"><span>PROFESSIONAL FOCUS</span><span class="card-index">01 / 05</span></div>
-          <img class="profile-photo" src="assets/Faruk%20Islam.png" alt="Portrait of Faruk Islam, Sr. Executive – Store" width="420" height="420" fetchpriority="high">
+          <img class="profile-photo" src="assets/Faruk%20Islam.png" alt="Full portrait of Faruk Islam, Sr. Executive – Store" width="420" height="420" fetchpriority="high" decoding="async">
           <div class="identity-name">Faruk Islam</div>
           <div class="identity-title">Store Operations</div>
           <div class="identity-rule"></div>
@@ -255,7 +256,7 @@
         </article>
         <article class="education-item reveal">
           <div class="education-year">2015</div>
-          <div class="education-details"><h3>Secondary School Certificate (SSC)</h3><p>Science · Dhanjura Kura High School</p></div>
+          <div class="education-details"><h3>Secondary School Certificate (SSC)</h3><p>Science · Dhaniar Kura High School</p></div>
           <div class="education-result"><span>GPA</span><strong>3.72</strong></div>
         </article>
       </div>
@@ -341,6 +342,19 @@
       </div>
     </section>
   </main>
+
+
+  <dialog class="resume-dialog" id="resume-dialog" aria-labelledby="resume-dialog-title">
+    <div class="resume-toolbar">
+      <div><p class="resume-toolbar-kicker">LIVE RESUME</p><h2 id="resume-dialog-title">Faruk Islam — Resume</h2></div>
+      <div class="resume-toolbar-actions">
+        <button class="resume-close" id="close-resume" type="button" aria-label="Close resume">Close</button>
+        <button class="resume-download" id="download-resume" type="button">Download PDF <span aria-hidden="true">↓</span></button>
+      </div>
+    </div>
+    <div class="resume-document" id="resume-preview" aria-live="polite"></div>
+    <p class="resume-print-help">To save a PDF, choose “Save as PDF” in your device’s print dialog.</p>
+  </dialog>
 
   <footer class="site-footer">
     <a class="footer-brand" href="#top">Faruk Islam<span>.</span></a>
