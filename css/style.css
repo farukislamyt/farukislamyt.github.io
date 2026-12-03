@@ -419,3 +419,103 @@ a.contact-row:hover .contact-arrow { transform: translate(3px,-3px); }
 
 /* Current-page resume navigation state */
 .nav-cta.active { outline: 1px solid var(--accent); outline-offset: 3px; }
+
+
+/* Dedicated resume page: reliable browser printing and PDF export */
+@media print {
+  html, body {
+    width: 100% !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    background: #fff !important;
+    color: #26332f !important;
+  }
+  body * {
+    visibility: visible !important;
+  }
+  .site-header,
+  .site-footer,
+  .page-grain,
+  .skip-link,
+  .resume-page-top,
+  .scroll-progress {
+    display: none !important;
+  }
+  #main, .resume-page {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+  .resume-sheet {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    background: #fff !important;
+    color: #26332f !important;
+  }
+  .resume-header,
+  .resume-layout,
+  .resume-main-col,
+  .resume-side-col,
+  .resume-block {
+    visibility: visible !important;
+    overflow: visible !important;
+  }
+  .resume-header {
+    grid-template-columns: 125px minmax(0, 1fr) !important;
+    gap: 20px !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .resume-photo {
+    width: 125px !important;
+    height: 145px !important;
+  }
+  .resume-layout {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1.65fr) minmax(185px, 1fr) !important;
+    gap: 20px !important;
+    padding-top: 18px !important;
+  }
+  .resume-side-col {
+    display: block !important;
+  }
+  .resume-block {
+    margin-bottom: 15px !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .resume-block h3,
+  .resume-block p,
+  .resume-block li,
+  .resume-role-row,
+  .resume-education,
+  .resume-links {
+    color: #26332f !important;
+  }
+  .resume-block li {
+    margin-bottom: 4px !important;
+  }
+  a {
+    color: #294b3b !important;
+    text-decoration: none !important;
+  }
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+}
