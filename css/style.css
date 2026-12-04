@@ -1022,3 +1022,12 @@ body{overflow-wrap:break-word}
  .resume-page .resume-page-footer{justify-content:flex-end!important}
  .resume-page .resume-page-label{display:none!important}
 }
+
+
+/* Resume v19: language section and verified operational metrics */
+.resume-page-two .resume-block{min-width:0}
+.resume-page-two .resume-block h3{break-after:avoid}
+.resume-page-two .resume-skill-grid span{overflow-wrap:anywhere}
+@media print{
+ .resume-page-two .resume-block{break-inside:avoid!important;page-break-inside:avoid!important}
+}
