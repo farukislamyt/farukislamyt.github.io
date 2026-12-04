@@ -953,3 +953,60 @@ body{overflow-wrap:break-word}
   .resume-page .resume-contact-grid span{font-size:8px!important}
   .resume-page .resume-qr img{width:22mm!important;height:22mm!important}
 }
+
+
+/* Resume page 2 header: reuse the same portrait–identity–QR alignment as page 1 */
+.resume-page .resume-header-second{
+  display:grid;grid-template-columns:30mm minmax(0,1fr) 23mm;
+  align-items:stretch;gap:6mm;min-height:38mm;
+  padding-bottom:5mm;margin:0 0 1mm;
+  border-bottom:3px solid #294b3b;
+}
+.resume-page .resume-header-second .resume-photo{
+  width:30mm;height:38mm;min-height:38mm;margin:0;
+  object-fit:contain;object-position:center;
+}
+.resume-page .resume-header-second .resume-identity{
+  display:flex;flex-direction:column;justify-content:space-between;
+  align-self:stretch;min-width:0;min-height:38mm;padding:0;
+}
+.resume-page .resume-header-second .resume-identity h2{margin:0;font-size:25px;line-height:1.08}
+.resume-page .resume-header-second .resume-role{margin:1mm 0 2mm;font-size:9px;line-height:1.2}
+.resume-page .resume-header-second .resume-contact-grid{
+  grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 10px;align-content:end;
+}
+.resume-page .resume-header-second .resume-contact-grid span{min-width:0;font-size:8px;line-height:1.2;gap:4px}
+.resume-page .resume-header-second .resume-qr{align-self:stretch;justify-content:center;gap:3px}
+.resume-page .resume-header-second .resume-qr img{width:22mm;height:22mm}
+.resume-page .resume-header-second .resume-qr span{font-size:7.5px;line-height:1.1}
+@media(max-width:760px){
+  .resume-page .resume-header-second{grid-template-columns:82px minmax(0,1fr) 58px;gap:9px;min-height:112px;padding-bottom:16px}
+  .resume-page .resume-header-second .resume-photo{width:82px;height:112px;min-height:112px}
+  .resume-page .resume-header-second .resume-identity{min-height:112px}
+  .resume-page .resume-header-second .resume-identity h2{font-size:21px}
+  .resume-page .resume-header-second .resume-overline{font-size:7px}
+  .resume-page .resume-header-second .resume-role{font-size:8px;margin:1px 0 3px}
+  .resume-page .resume-header-second .resume-contact-grid{grid-template-columns:1fr;gap:3px}
+  .resume-page .resume-header-second .resume-contact-grid span{font-size:7.5px}
+  .resume-page .resume-header-second .resume-qr img{width:54px;height:54px}
+}
+@media(max-width:480px){
+  .resume-page .resume-header-second{grid-template-columns:68px minmax(0,1fr) 48px;gap:7px;min-height:94px}
+  .resume-page .resume-header-second .resume-photo{width:68px;height:94px;min-height:94px}
+  .resume-page .resume-header-second .resume-identity{min-height:94px}
+  .resume-page .resume-header-second .resume-identity h2{font-size:18px}
+  .resume-page .resume-header-second .resume-overline{font-size:6px;letter-spacing:.08em}
+  .resume-page .resume-header-second .resume-role{font-size:7px}
+  .resume-page .resume-header-second .resume-contact-grid span{font-size:7px}
+  .resume-page .resume-header-second .resume-contact-grid b{font-size:9px}
+  .resume-page .resume-header-second .resume-qr img{width:44px;height:44px}
+}
+@media print{
+  .resume-page .resume-header-second{grid-template-columns:30mm minmax(0,1fr) 23mm!important;gap:6mm!important;min-height:38mm!important;padding-bottom:5mm!important}
+  .resume-page .resume-header-second .resume-photo{width:30mm!important;height:38mm!important;min-height:38mm!important;margin:0!important}
+  .resume-page .resume-header-second .resume-identity{min-height:38mm!important}
+  .resume-page .resume-header-second .resume-identity h2{font-size:25px!important}
+  .resume-page .resume-header-second .resume-contact-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:3px 10px!important}
+  .resume-page .resume-header-second .resume-contact-grid span{font-size:8px!important}
+  .resume-page .resume-header-second .resume-qr img{width:22mm!important;height:22mm!important}
+}
