@@ -1010,3 +1010,15 @@ body{overflow-wrap:break-word}
   .resume-page .resume-header-second .resume-contact-grid span{font-size:8px!important}
   .resume-page .resume-header-second .resume-qr img{width:22mm!important;height:22mm!important}
 }
+
+
+/* Resume cleanup: remove redundant overline and page-label spacing */
+.resume-page .resume-identity{justify-content:center}
+.resume-page .resume-header-second .resume-identity{justify-content:center}
+.resume-page .resume-page-footer{justify-content:flex-end}
+.resume-page .resume-page-label{display:none}
+@media print{
+ .resume-page .resume-identity,.resume-page .resume-header-second .resume-identity{justify-content:center!important}
+ .resume-page .resume-page-footer{justify-content:flex-end!important}
+ .resume-page .resume-page-label{display:none!important}
+}
