@@ -1240,3 +1240,41 @@ body{overflow-wrap:break-word}
   .resume-page .resume-page-footer{margin-top:auto!important}
   *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
 }
+
+
+/* Resume v23 — simplified, role-focused two-page A4 layout */
+.resume-page .resume-header{
+  grid-template-columns:30mm minmax(0,1fr);
+  gap:7mm;
+  align-items:center;
+}
+.resume-page .resume-identity{min-width:0}
+.resume-page .resume-contact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.resume-page .resume-page-one>.resume-block{margin-bottom:4.2mm}
+.resume-page .resume-page-two{
+  justify-content:flex-start;
+  gap:0;
+}
+.resume-page .resume-page-two>.resume-block{margin-bottom:7mm}
+.resume-page .resume-page-two .resume-skill-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:3mm 7mm}
+.resume-page .resume-education{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start}
+.resume-page .resume-education>div{min-width:0}
+.resume-page .resume-education span{display:block}
+.resume-page .resume-education>b{white-space:nowrap}
+.resume-page .resume-block h3{letter-spacing:.12em}
+.resume-page .resume-block li{orphans:2;widows:2}
+@media(max-width:760px){
+ .resume-page .resume-header{grid-template-columns:88px minmax(0,1fr);gap:12px}
+ .resume-page .resume-contact-grid{grid-template-columns:1fr}
+ .resume-page .resume-page-two>.resume-block{margin-bottom:20px}
+}
+@media(max-width:420px){
+ .resume-page .resume-header{grid-template-columns:72px minmax(0,1fr)}
+}
+@media print{
+ .resume-page .resume-header{grid-template-columns:30mm minmax(0,1fr)!important;gap:7mm!important}
+ .resume-page .resume-contact-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .resume-page .resume-page-two{justify-content:flex-start!important}
+ .resume-page .resume-page-two>.resume-block{margin:0 0 7mm!important}
+ .resume-page .resume-page-two .resume-skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
