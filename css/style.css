@@ -1107,3 +1107,40 @@ body{overflow-wrap:break-word}
   .resume-page .resume-page-footer{margin-top:auto!important}
   *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
 }
+
+
+/* Responsive navigation and home layout guardrails */
+@media(max-width:900px){
+  .nav-wrap{gap:14px;padding-inline:20px}
+  .main-nav{display:none;position:absolute;left:0;right:0;top:71px;padding:14px 22px 20px;
+    background:var(--surface);border-bottom:1px solid var(--line);box-shadow:var(--shadow);z-index:70}
+  .main-nav.is-open{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 18px}
+  .main-nav a{padding:11px 0;border-bottom:1px solid var(--line);font-size:12px}
+  .menu-toggle{display:grid;gap:5px}
+}
+@media(max-width:700px){
+  .main-nav.is-open{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero{width:100%;max-width:100%;overflow:hidden}
+  .hero-copy,.hero-aside,.home-contact-copy,.home-contact-actions{min-width:0;max-width:100%}
+  .hero-intro,.home-feature p,.home-career-copy{overflow-wrap:anywhere}
+  .hero-actions{display:flex;flex-wrap:wrap}
+  .hero-actions .button{max-width:100%;white-space:normal}
+  .identity-card{max-width:100%}
+  .identity-flow{min-width:0}
+  .home-stats,.home-expertise-grid{width:100%;min-width:0}
+  .home-feature,.home-career-card{min-width:0;max-width:100%}
+  .home-career-card{gap:22px}
+  .site-footer{flex-wrap:wrap}
+}
+@media(max-width:380px){
+  .nav-wrap{padding-inline:14px}
+  .brand{gap:7px}
+  .brand-logo{width:40px}
+  .brand-name{font-size:14px}
+  .nav-actions{gap:7px}
+  .hero h1{font-size:clamp(58px,16vw,76px)}
+  .home-stats{grid-template-columns:1fr 1fr}
+  .home-stat{padding-inline:8px}
+  .home-stat .stat-value{font-size:25px}
+  .main-nav.is-open{padding-inline:16px}
+}
