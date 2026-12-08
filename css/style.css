@@ -1333,3 +1333,38 @@ body{overflow-wrap:break-word}
  .resume-page .resume-strengths .resume-skill-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}
  .resume-page .resume-page-footer{margin-top:auto!important}
 }
+
+
+/* Resume v25 — balance page-one vertical spacing in printed A4 output */
+@media print {
+  .resume-page .resume-page-one {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+    height: 277mm !important;
+    min-height: 277mm !important;
+    overflow: hidden !important;
+  }
+  .resume-page .resume-page-one > .resume-page-footer {
+    margin-top: 0 !important;
+  }
+  .resume-page .resume-page-one > .resume-header {
+    padding-bottom: 6mm !important;
+  }
+  .resume-page .resume-page-one > .resume-block {
+    margin-bottom: 4.5mm !important;
+  }
+  .resume-page .resume-page-one > .resume-block p {
+    font-size: 9.2px !important;
+    line-height: 1.55 !important;
+  }
+  .resume-page .resume-page-one .resume-experience-list li {
+    font-size: 8.6px !important;
+    line-height: 1.43 !important;
+    margin-bottom: 1.8mm !important;
+  }
+  .resume-page .resume-page-one .resume-metrics {
+    margin-bottom: 4.5mm !important;
+    padding: 3.2mm 0 !important;
+  }
+}
