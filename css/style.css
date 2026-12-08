@@ -1368,3 +1368,78 @@ body{overflow-wrap:break-word}
     padding: 3.2mm 0 !important;
   }
 }
+
+
+/* Resume v26 — readable, full-width A4 print layout */
+@media print {
+  @page { size: A4 portrait; margin: 10mm; }
+
+  .resume-page .resume-sheet {
+    width: 190mm !important;
+    max-width: 190mm !important;
+    height: 277mm !important;
+    min-height: 277mm !important;
+    margin: 0 !important;
+    padding: 5mm 5mm 4mm !important;
+    box-sizing: border-box !important;
+    overflow: visible !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+  }
+
+  .resume-page .resume-page-one {
+    justify-content: flex-start !important;
+    gap: 0 !important;
+  }
+
+  .resume-page .resume-page-one > .resume-header {
+    padding-bottom: 4mm !important;
+    margin-bottom: 3mm !important;
+  }
+
+  .resume-page .resume-page-one > .resume-block {
+    margin: 0 0 3.5mm !important;
+  }
+
+  .resume-page .resume-page-one > .resume-block p {
+    font-size: 9.6px !important;
+    line-height: 1.48 !important;
+  }
+
+  .resume-page .resume-page-one .resume-metrics {
+    margin: 0 0 3.5mm !important;
+    padding: 2.5mm 0 !important;
+  }
+
+  .resume-page .resume-page-one .resume-experience-list {
+    margin-top: 1.8mm !important;
+  }
+
+  .resume-page .resume-page-one .resume-experience-list li {
+    font-size: 8.9px !important;
+    line-height: 1.42 !important;
+    margin: 0 0 1.5mm !important;
+  }
+
+  .resume-page .resume-page-one .resume-strengths {
+    margin-top: 0 !important;
+  }
+
+  .resume-page .resume-page-one > .resume-page-footer {
+    margin-top: auto !important;
+    padding-top: 2mm !important;
+  }
+
+  .resume-page .resume-page-two {
+    justify-content: flex-start !important;
+  }
+
+  .resume-page .resume-page-two > .resume-block {
+    margin: 0 0 4.5mm !important;
+  }
+
+  .resume-page .resume-page-two > .resume-page-footer {
+    margin-top: auto !important;
+  }
+}
