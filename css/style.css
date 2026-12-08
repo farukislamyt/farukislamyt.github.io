@@ -1278,3 +1278,58 @@ body{overflow-wrap:break-word}
  .resume-page .resume-page-two>.resume-block{margin:0 0 7mm!important}
  .resume-page .resume-page-two .resume-skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 }
+
+
+/* Resume v24 — detailed professional edition */
+.resume-page .resume-sheet{background:#fff;color:#26332f}
+.resume-page .resume-header{grid-template-columns:30mm minmax(0,1fr)!important;align-items:center;gap:7mm!important}
+.resume-page .resume-identity h2{font-size:27px;letter-spacing:-.035em}
+.resume-page .resume-role{font-weight:700;color:#315b47}
+.resume-page .resume-block h3{font-size:9.2px;letter-spacing:.14em;text-transform:uppercase;color:#315b47;border-color:#cbd8ce}
+.resume-page .resume-block p{font-size:8.9px;line-height:1.52;color:#35423b}
+.resume-page .resume-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3mm;margin:0 0 4.5mm;padding:3mm 0;border-top:1px solid #dce5dd;border-bottom:1px solid #dce5dd}
+.resume-page .resume-metrics>div{display:flex;flex-direction:column;gap:1mm;text-align:center}
+.resume-page .resume-metrics strong{font:800 17px/1 Manrope,Arial,sans-serif;color:#294b3b}
+.resume-page .resume-metrics span{font-size:7.4px;line-height:1.3;color:#66756b}
+.resume-page .resume-role-row{align-items:flex-start}
+.resume-page .resume-role-row strong{font-size:11px}
+.resume-page .resume-role-row b{font-size:9px;letter-spacing:.04em}
+.resume-page .resume-location{font-size:7.7px!important;line-height:1.4!important;color:#6b776f!important}
+.resume-page .resume-experience-list{margin:2.2mm 0 0;padding-left:4.5mm}
+.resume-page .resume-experience-list li{font-size:8.25px;line-height:1.38;margin:0 0 1.65mm;padding-left:.5mm;color:#35423b}
+.resume-page .resume-experience-list li strong{color:#263d30;font-weight:700}
+.resume-page .resume-strengths{margin-top:1mm}
+.resume-page .resume-strengths .resume-skill-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:2mm}
+.resume-page .resume-skill-grid{gap:2.6mm 5mm}
+.resume-page .resume-skill-grid span{font-size:8.15px;line-height:1.38;color:#35423b}
+.resume-page .resume-skill-grid strong{color:#263d30}
+.resume-page .resume-page-two>.resume-block{margin-bottom:5.5mm}
+.resume-page .resume-education{padding:2.1mm 0}
+.resume-page .resume-education strong{font-size:8.8px}
+.resume-page .resume-education span{font-size:7.8px;line-height:1.38;color:#59675e}
+.resume-page .resume-education>b{font-size:8.7px;color:#315b47}
+.resume-page .resume-page-footer{font-size:7.5px;color:#718077}
+@media(max-width:760px){
+ .resume-page .resume-metrics{gap:8px}
+ .resume-page .resume-metrics strong{font-size:16px}
+ .resume-page .resume-metrics span{font-size:9px}
+ .resume-page .resume-experience-list li{font-size:13px;line-height:1.5;margin-bottom:9px}
+ .resume-page .resume-strengths .resume-skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .resume-page .resume-page-two>.resume-block{margin-bottom:20px}
+}
+@media(max-width:420px){
+ .resume-page .resume-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .resume-page .resume-metrics span{font-size:8px}
+ .resume-page .resume-strengths .resume-skill-grid{grid-template-columns:1fr}
+}
+@media print{
+ .resume-page .resume-sheet{width:190mm!important;max-width:190mm!important;height:277mm!important;min-height:277mm!important;padding:6mm 6mm 5mm!important;overflow:hidden!important}
+ .resume-page .resume-header{grid-template-columns:30mm minmax(0,1fr)!important;gap:7mm!important}
+ .resume-page .resume-metrics{margin:0 0 3.6mm!important;padding:2.5mm 0!important}
+ .resume-page .resume-experience-list li{font-size:8.05px!important;line-height:1.34!important;margin-bottom:1.45mm!important}
+ .resume-page .resume-page-one>.resume-block{margin-bottom:3.3mm!important}
+ .resume-page .resume-page-two>.resume-block{margin:0 0 5mm!important}
+ .resume-page .resume-page-two .resume-skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .resume-page .resume-strengths .resume-skill-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+ .resume-page .resume-page-footer{margin-top:auto!important}
+}
