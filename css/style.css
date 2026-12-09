@@ -1646,3 +1646,41 @@ body{overflow-wrap:break-word}
   .resume-page .resume-identity .resume-company{font-size:7.8px!important}
   .resume-page .resume-identity .resume-contact-grid span{font-size:7.2px!important}
 }
+
+
+/* Resume header v28 — content-driven identity height; prevent text clipping */
+.resume-page .resume-header{
+  align-items:stretch!important;
+}
+.resume-page .resume-identity{
+  height:auto!important;
+  min-height:0!important;
+  overflow:visible!important;
+  align-self:stretch!important;
+}
+.resume-page .resume-qr{
+  min-height:0!important;
+  align-self:stretch!important;
+}
+@media(max-width:760px){
+  .resume-page .resume-identity{
+    height:auto!important;
+    min-height:0!important;
+    overflow:visible!important;
+  }
+  .resume-page .resume-qr{min-height:0!important}
+}
+@media(max-width:420px){
+  .resume-page .resume-identity{
+    height:auto!important;
+    min-height:0!important;
+  }
+}
+@media print{
+  .resume-page .resume-identity{
+    height:auto!important;
+    min-height:0!important;
+    overflow:visible!important;
+  }
+  .resume-page .resume-qr{min-height:0!important}
+}
