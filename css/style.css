@@ -1510,3 +1510,139 @@ body{overflow-wrap:break-word}
   .resume-page .resume-photo{width:30mm!important;height:37mm!important}
   .resume-page .resume-qr img{width:21mm!important;height:21mm!important}
 }
+
+
+/* Resume header v27 — fixed full-photo frame and balanced three-column identity */
+.resume-page .resume-header{
+  display:grid!important;
+  grid-template-columns:30mm minmax(0,1fr) 22mm!important;
+  gap:5mm!important;
+  align-items:stretch!important;
+  min-width:0!important;
+}
+.resume-page .resume-photo{
+  display:block!important;
+  width:30mm!important;
+  height:37mm!important;
+  min-width:30mm!important;
+  min-height:37mm!important;
+  max-width:30mm!important;
+  object-fit:contain!important;
+  object-position:center center!important;
+  background:#fff!important;
+  align-self:center!important;
+}
+.resume-page .resume-identity{
+  min-width:0!important;
+  min-height:37mm!important;
+  height:37mm!important;
+  display:flex!important;
+  flex-direction:column!important;
+  justify-content:center!important;
+  align-items:flex-start!important;
+  gap:1mm!important;
+  overflow:hidden!important;
+}
+.resume-page .resume-identity h2{
+  max-width:100%!important;
+  margin:0!important;
+  font-size:23px!important;
+  line-height:1.08!important;
+  overflow-wrap:anywhere!important;
+}
+.resume-page .resume-identity .resume-role{
+  max-width:100%!important;
+  margin:0!important;
+  font-size:8.5px!important;
+  line-height:1.25!important;
+  white-space:normal!important;
+  overflow-wrap:anywhere!important;
+}
+.resume-page .resume-identity .resume-company{
+  max-width:100%!important;
+  margin:0!important;
+  color:#315b47!important;
+  font-size:8px!important;
+  line-height:1.2!important;
+  font-weight:800!important;
+  letter-spacing:.04em!important;
+  overflow-wrap:anywhere!important;
+}
+.resume-page .resume-identity .resume-contact-grid{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr)!important;
+  gap:1mm!important;
+  width:100%!important;
+  min-width:0!important;
+  margin:1mm 0 0!important;
+}
+.resume-page .resume-identity .resume-contact-grid span{
+  display:block!important;
+  min-width:0!important;
+  max-width:100%!important;
+  margin:0!important;
+  font-size:7.5px!important;
+  line-height:1.2!important;
+  white-space:normal!important;
+  overflow-wrap:anywhere!important;
+  word-break:normal!important;
+}
+.resume-page .resume-identity .resume-contact-grid b{margin-right:1mm!important}
+.resume-page .resume-qr{
+  width:22mm!important;
+  min-width:22mm!important;
+  min-height:37mm!important;
+  align-self:center!important;
+}
+@media(max-width:760px){
+  .resume-page .resume-header{
+    grid-template-columns:76px minmax(0,1fr) 52px!important;
+    gap:10px!important;
+    align-items:stretch!important;
+  }
+  .resume-page .resume-photo{
+    width:76px!important;height:104px!important;
+    min-width:76px!important;min-height:104px!important;
+    max-width:76px!important;
+  }
+  .resume-page .resume-identity{
+    height:104px!important;min-height:104px!important;
+    gap:3px!important;
+  }
+  .resume-page .resume-identity h2{font-size:21px!important}
+  .resume-page .resume-identity .resume-role{font-size:8px!important}
+  .resume-page .resume-identity .resume-company{font-size:7.8px!important}
+  .resume-page .resume-identity .resume-contact-grid{gap:3px!important;margin-top:2px!important}
+  .resume-page .resume-identity .resume-contact-grid span{font-size:7.4px!important;line-height:1.2!important}
+  .resume-page .resume-qr{width:52px!important;min-width:52px!important;min-height:104px!important}
+}
+@media(max-width:420px){
+  .resume-page .resume-header{
+    grid-template-columns:60px minmax(0,1fr) 43px!important;
+    gap:7px!important;
+  }
+  .resume-page .resume-photo{
+    width:60px!important;height:84px!important;
+    min-width:60px!important;min-height:84px!important;
+    max-width:60px!important;
+  }
+  .resume-page .resume-identity{height:84px!important;min-height:84px!important;gap:2px!important}
+  .resume-page .resume-identity h2{font-size:17px!important}
+  .resume-page .resume-identity .resume-role{font-size:7.2px!important}
+  .resume-page .resume-identity .resume-company{font-size:7px!important}
+  .resume-page .resume-identity .resume-contact-grid{gap:2px!important;margin-top:1px!important}
+  .resume-page .resume-identity .resume-contact-grid span{font-size:6.7px!important}
+  .resume-page .resume-qr{width:43px!important;min-width:43px!important;min-height:84px!important}
+}
+@media print{
+  .resume-page .resume-header{
+    grid-template-columns:30mm minmax(0,1fr) 22mm!important;
+    gap:5mm!important;
+  }
+  .resume-page .resume-photo{width:30mm!important;height:37mm!important;object-fit:contain!important}
+  .resume-page .resume-identity{height:37mm!important;min-height:37mm!important}
+  .resume-page .resume-identity h2{font-size:22px!important}
+  .resume-page .resume-identity .resume-role{font-size:8.2px!important}
+  .resume-page .resume-identity .resume-company{font-size:7.8px!important}
+  .resume-page .resume-identity .resume-contact-grid span{font-size:7.2px!important}
+}
