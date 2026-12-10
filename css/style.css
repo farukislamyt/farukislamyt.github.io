@@ -1716,3 +1716,50 @@ body{overflow-wrap:break-word}
     object-fit:cover!important;object-position:center 68%!important;
   }
 }
+
+/* Resume header update — 45.5mm × 55mm portrait frame on desktop and print */
+@media (min-width: 761px) {
+  .resume-page .resume-header,
+  .resume-page .resume-header-second {
+    grid-template-columns: 45.5mm minmax(0, 1fr) 23mm !important;
+  }
+
+  .resume-page .resume-photo,
+  .resume-page .resume-header-second .resume-photo {
+    width: 45.5mm !important;
+    height: 55mm !important;
+    min-width: 45.5mm !important;
+    min-height: 55mm !important;
+    max-width: 45.5mm !important;
+    object-fit: cover !important;
+    object-position: top !important;
+  }
+
+  .resume-page .resume-identity,
+  .resume-page .resume-header-second .resume-identity {
+    min-height: 55mm !important;
+  }
+}
+
+@media print {
+  .resume-page .resume-header,
+  .resume-page .resume-header-second {
+    grid-template-columns: 45.5mm minmax(0, 1fr) 23mm !important;
+  }
+
+  .resume-page .resume-photo,
+  .resume-page .resume-header-second .resume-photo {
+    width: 45.5mm !important;
+    height: 55mm !important;
+    min-width: 45.5mm !important;
+    min-height: 55mm !important;
+    max-width: 45.5mm !important;
+    object-fit: cover !important;
+    object-position: top !important;
+  }
+
+  .resume-page .resume-identity,
+  .resume-page .resume-header-second .resume-identity {
+    min-height: 55mm !important;
+  }
+}
