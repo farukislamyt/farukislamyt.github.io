@@ -1684,3 +1684,35 @@ body{overflow-wrap:break-word}
   }
   .resume-page .resume-qr{min-height:0!important}
 }
+
+
+/* Resume header v29 — photo frame follows the visible portrait, not empty image margins */
+.resume-page .resume-photo{
+  width:30mm!important;height:29mm!important;
+  min-width:30mm!important;min-height:29mm!important;max-width:30mm!important;
+  object-fit:cover!important;object-position:center 68%!important;
+  align-self:center!important;
+}
+.resume-page .resume-header{align-items:center!important}
+.resume-page .resume-identity,.resume-page .resume-qr{align-self:center!important}
+@media(max-width:760px){
+  .resume-page .resume-photo{
+    width:76px!important;height:92px!important;
+    min-width:76px!important;min-height:92px!important;max-width:76px!important;
+    object-fit:cover!important;object-position:center 68%!important;
+  }
+  .resume-page .resume-header{align-items:center!important}
+}
+@media(max-width:420px){
+  .resume-page .resume-photo{
+    width:60px!important;height:74px!important;
+    min-width:60px!important;min-height:74px!important;max-width:60px!important;
+  }
+}
+@media print{
+  .resume-page .resume-photo{
+    width:30mm!important;height:29mm!important;
+    min-width:30mm!important;min-height:29mm!important;max-width:30mm!important;
+    object-fit:cover!important;object-position:center 68%!important;
+  }
+}
