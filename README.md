@@ -3,7 +3,7 @@
 A responsive, static GitHub Pages portfolio built from the professional information in Faruk Islam's two-page resume. The supplied portrait is displayed without cropping in the profile card and used as the social sharing image. A resume preview is generated in the browser from the portfolio's resume data; visitors can print it or save it as PDF without a PDF/DOCX resume being stored in the repository.
 
 ## Resume-based content
-- Current position: Sr. Executive – Store, ALLEX FURNITURE (05 February 2022–Present)
+- Current position: Officer – Store & Inventory, ALLEX FURNITURE (05 February 2022–Present)
 - Work focus: material and finished-goods receiving, physical inspection, inventory operations involving 1,000+ items, Odoo ERP, regular physical stock counts and reconciliation, staff supervision, ledger and register maintenance, product distribution, store requisitions, purchase indents, receiving notes, and operational reporting
 - Education: BA in Philosophy (2024), HSC Humanities (2017), SSC Science (2015)
 - Listed tools: Odoo Enterprise Resource Planning; Microsoft Word, Excel and PowerPoint; Adobe Illustrator and Photoshop
