@@ -1763,3 +1763,45 @@ body{overflow-wrap:break-word}
     min-height: 45mm !important;
   }
 }
+
+
+/* Resume header contact details: keep the address readable on screen and in print */
+.resume-page .resume-contact-grid .resume-address {
+  grid-column: 1 / -1;
+  align-items: flex-start;
+  line-height: 1.25;
+}
+@media (max-width: 760px) {
+  .resume-page .resume-header {
+    align-items: center !important;
+  }
+  .resume-page .resume-identity {
+    height: auto !important;
+    min-height: 0 !important;
+    align-self: center !important;
+    overflow: visible !important;
+  }
+  .resume-page .resume-identity .resume-contact-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 3px !important;
+  }
+  .resume-page .resume-identity .resume-contact-grid .resume-address {
+    grid-column: 1 !important;
+  }
+  .resume-page .resume-qr {
+    min-height: 0 !important;
+    align-self: center !important;
+  }
+}
+@media (max-width: 420px) {
+  .resume-page .resume-identity {
+    height: auto !important;
+    min-height: 0 !important;
+  }
+}
+@media print {
+  .resume-page .resume-contact-grid .resume-address {
+    grid-column: 1 / -1 !important;
+    font-size: 7.2px !important;
+  }
+}
