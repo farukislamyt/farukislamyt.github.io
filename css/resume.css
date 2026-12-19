@@ -1993,3 +1993,33 @@ body{overflow-wrap:break-word}
     outline: 1px solid #dfe5df !important;
   }
 }
+
+
+/* Resume header contact icons and linked contact details */
+.resume-page .resume-contact-grid span {
+  align-items: center !important;
+  gap: 1.5mm !important;
+  min-width: 0 !important;
+}
+.resume-page .resume-contact-grid svg {
+  display: block !important;
+  width: 3.6mm !important;
+  height: 3.6mm !important;
+  min-width: 3.6mm !important;
+  flex: 0 0 3.6mm !important;
+  fill: none !important;
+  stroke: #52745d !important;
+  stroke-width: 1.7 !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+}
+.resume-page .resume-contact-grid a {
+  min-width: 0 !important;
+  color: #45564c !important;
+  text-decoration: none !important;
+  overflow-wrap: anywhere !important;
+}
+.resume-page .resume-contact-grid a:hover {
+  color: #294b3b !important;
+  text-decoration: underline !important;
+}
