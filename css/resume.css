@@ -147,16 +147,13 @@
 
 .resume-contact-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.2mm 3mm;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.2mm 0;
   width: 100%;
   min-width: 0;
   margin: 0;
 }
 
-.resume-contact-grid .resume-address {
-  grid-column: 1 / -1;
-}
 
 .resume-contact-grid span {
   display: flex;
