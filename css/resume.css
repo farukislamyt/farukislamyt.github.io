@@ -1984,3 +1984,12 @@ body{overflow-wrap:break-word}
     print-color-adjust: exact !important;
   }
 }
+
+
+/* Keep the screen sheet's printable content box exactly 180mm wide. */
+@media screen {
+  .resume-page .resume-sheet {
+    border: 0 !important;
+    outline: 1px solid #dfe5df !important;
+  }
+}
