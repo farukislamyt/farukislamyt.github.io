@@ -1634,3 +1634,353 @@ body{overflow-wrap:break-word}
   }
 }
 
+
+
+/* =========================================================
+   Resume layout specification — unified screen and print
+   A4: 210 × 297mm | margins: 15mm | content: 180 × 267mm
+   ========================================================= */
+
+.resume-page {
+  box-sizing: border-box !important;
+  display: block !important;
+  width: 210mm !important;
+  min-width: 210mm !important;
+  max-width: 210mm !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+}
+
+.resume-page .resume-sheet {
+  box-sizing: border-box !important;
+  display: flex !important;
+  flex-direction: column !important;
+  position: relative !important;
+  width: 210mm !important;
+  min-width: 210mm !important;
+  max-width: 210mm !important;
+  height: auto !important;
+  min-height: 297mm !important;
+  margin: 0 auto 12mm !important;
+  padding: 15mm !important;
+  overflow: visible !important;
+  border: 1px solid #dfe5df !important;
+  background: #fff !important;
+  color: #26332f !important;
+  box-shadow: 0 12px 45px rgba(24, 40, 32, .12) !important;
+  font-family: Arial, sans-serif !important;
+}
+
+.resume-page .resume-sheet > * {
+  box-sizing: border-box;
+  flex-shrink: 0;
+  max-width: 180mm;
+}
+
+.resume-page .resume-header {
+  display: grid !important;
+  grid-template-columns: 37.22mm 107.78mm 23mm !important;
+  grid-template-rows: auto !important;
+  column-gap: 6mm !important;
+  row-gap: 0 !important;
+  align-items: center !important;
+  width: 180mm !important;
+  min-width: 180mm !important;
+  max-width: 180mm !important;
+  min-height: 45mm !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 0 3mm !important;
+  border-bottom: 1px solid #dce4dd !important;
+}
+
+.resume-page .resume-photo {
+  display: block !important;
+  box-sizing: border-box !important;
+  width: 37.22mm !important;
+  min-width: 37.22mm !important;
+  max-width: 37.22mm !important;
+  height: 45mm !important;
+  min-height: 45mm !important;
+  max-height: 45mm !important;
+  margin: 0 !important;
+  object-fit: cover !important;
+  object-position: top center !important;
+  align-self: center !important;
+}
+
+.resume-page .resume-identity {
+  display: block !important;
+  box-sizing: border-box !important;
+  width: 107.78mm !important;
+  min-width: 0 !important;
+  max-width: 107.78mm !important;
+  min-height: 45mm !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: visible !important;
+  align-self: center !important;
+}
+
+.resume-page .resume-identity h2,
+.resume-page .resume-identity p,
+.resume-page .resume-contact-grid span {
+  max-width: 100% !important;
+  overflow-wrap: anywhere !important;
+  word-break: normal !important;
+}
+
+.resume-page .resume-identity h2 {
+  margin: 0 0 1.5mm !important;
+  font-size: 22pt !important;
+  line-height: 1.08 !important;
+}
+
+.resume-page .resume-identity .resume-role {
+  margin: 0 0 1mm !important;
+  font-size: 9.5pt !important;
+  line-height: 1.25 !important;
+}
+
+.resume-page .resume-identity .resume-company {
+  margin: 0 0 2mm !important;
+  font-size: 8pt !important;
+  line-height: 1.2 !important;
+}
+
+.resume-page .resume-contact-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 1.2mm 3mm !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+}
+
+.resume-page .resume-contact-grid span {
+  display: flex !important;
+  align-items: flex-start !important;
+  min-width: 0 !important;
+  font-size: 7.2pt !important;
+  line-height: 1.25 !important;
+}
+
+.resume-page .resume-contact-grid .resume-address {
+  grid-column: 1 / -1 !important;
+}
+
+.resume-page .resume-qr {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-self: end !important;
+  align-self: center !important;
+  width: 23mm !important;
+  min-width: 23mm !important;
+  max-width: 23mm !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.resume-page .resume-qr img {
+  display: block !important;
+  width: 23mm !important;
+  min-width: 23mm !important;
+  max-width: 23mm !important;
+  height: 23mm !important;
+  max-height: 23mm !important;
+  object-fit: contain !important;
+}
+
+.resume-page .resume-qr span {
+  display: block !important;
+  margin-top: 1mm !important;
+  font-size: 6pt !important;
+  line-height: 1.1 !important;
+  letter-spacing: .12em !important;
+}
+
+.resume-page .resume-page-one > .resume-header + .resume-block {
+  margin-top: 5mm !important;
+}
+
+.resume-page .resume-block,
+.resume-page .resume-metrics,
+.resume-page .resume-continuation {
+  width: 180mm !important;
+  max-width: 180mm !important;
+  min-width: 0 !important;
+}
+
+.resume-page .resume-block {
+  margin-bottom: 4mm !important;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.resume-page .resume-block h3 {
+  margin-bottom: 2mm !important;
+  padding-bottom: 1.5mm !important;
+  font-size: 9pt !important;
+  line-height: 1.25 !important;
+}
+
+.resume-page .resume-block p,
+.resume-page .resume-block li {
+  font-size: 8.2pt !important;
+  line-height: 1.42 !important;
+}
+
+.resume-page .resume-block li {
+  margin-bottom: 1.2mm !important;
+}
+
+.resume-page .resume-page-footer {
+  box-sizing: border-box !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  flex: 0 0 8mm !important;
+  width: 180mm !important;
+  min-width: 180mm !important;
+  max-width: 180mm !important;
+  min-height: 8mm !important;
+  height: 8mm !important;
+  margin: auto 0 0 !important;
+  padding: 1mm 0 0 !important;
+  border-top: 1px solid #dce4dd !important;
+  color: #64766a !important;
+  font-size: 7pt !important;
+}
+
+.resume-page .resume-page-one {
+  break-after: page !important;
+  page-break-after: always !important;
+}
+
+.resume-page .resume-page-two {
+  break-after: auto !important;
+  page-break-after: auto !important;
+}
+
+.resume-page .resume-continuation {
+  display: flex !important;
+  align-items: baseline !important;
+  justify-content: space-between !important;
+  gap: 5mm !important;
+  margin: 0 0 7mm !important;
+  padding: 0 0 3mm !important;
+  border-bottom: 2px solid #294b3b !important;
+}
+
+.resume-page .resume-continuation h2 {
+  margin: 0 !important;
+  font-size: 18pt !important;
+  line-height: 1.2 !important;
+}
+
+.resume-page .resume-continuation span {
+  font-size: 7pt !important;
+  letter-spacing: .1em !important;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+
+  html,
+  body {
+    width: 210mm !important;
+    min-width: 210mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    background: #fff !important;
+  }
+
+  #main,
+  .resume-page {
+    display: block !important;
+    width: 210mm !important;
+    min-width: 210mm !important;
+    max-width: 210mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+
+  .resume-page .resume-sheet {
+    width: 210mm !important;
+    min-width: 210mm !important;
+    max-width: 210mm !important;
+    height: auto !important;
+    min-height: 297mm !important;
+    margin: 0 !important;
+    padding: 15mm !important;
+    overflow: visible !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .resume-page .resume-page-two {
+    break-after: auto !important;
+    page-break-after: auto !important;
+  }
+
+  .resume-page .resume-header {
+    width: 180mm !important;
+    min-width: 180mm !important;
+    max-width: 180mm !important;
+    grid-template-columns: 37.22mm 107.78mm 23mm !important;
+    column-gap: 6mm !important;
+    min-height: 45mm !important;
+  }
+
+  .resume-page .resume-photo {
+    width: 37.22mm !important;
+    min-width: 37.22mm !important;
+    max-width: 37.22mm !important;
+    height: 45mm !important;
+    min-height: 45mm !important;
+    max-height: 45mm !important;
+  }
+
+  .resume-page .resume-identity {
+    width: 107.78mm !important;
+    min-height: 45mm !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  .resume-page .resume-qr,
+  .resume-page .resume-qr img {
+    width: 23mm !important;
+    min-width: 23mm !important;
+    max-width: 23mm !important;
+  }
+
+  .resume-page .resume-qr img {
+    height: 23mm !important;
+  }
+
+  .resume-page .resume-page-footer {
+    min-height: 8mm !important;
+    height: 8mm !important;
+  }
+
+  .resume-page .resume-block,
+  .resume-page .resume-education {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}
