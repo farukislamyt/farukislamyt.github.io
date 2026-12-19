@@ -83,6 +83,8 @@
   display: grid;
   grid-template-columns: 37.22mm 107.78mm 23mm;
   grid-template-rows: auto;
+  grid-template-areas: "photo identity qr";
+  grid-auto-flow: row;
   column-gap: 6mm;
   row-gap: 0;
   align-items: center;
@@ -94,6 +96,7 @@
 }
 
 .resume-photo {
+  grid-area: photo;
   display: block;
   width: 37.22mm;
   min-width: 37.22mm;
@@ -109,6 +112,7 @@
 }
 
 .resume-identity {
+  grid-area: identity;
   display: block;
   width: 107.78mm;
   min-width: 0;
@@ -146,9 +150,11 @@
 }
 
 .resume-contact-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 1.2mm 0;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 1.2mm;
+  grid-column: auto;
   width: 100%;
   min-width: 0;
   margin: 0;
@@ -157,6 +163,7 @@
 
 .resume-contact-grid span {
   display: flex;
+  width: 100%;
   align-items: center;
   gap: 1.5mm;
   min-width: 0;
@@ -192,6 +199,7 @@
 }
 
 .resume-qr {
+  grid-area: qr;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -544,6 +552,7 @@
   }
 
   .resume-photo {
+    grid-area: photo !important;
     width: 37.22mm !important;
     min-width: 37.22mm !important;
     max-width: 37.22mm !important;
@@ -553,6 +562,7 @@
   }
 
   .resume-identity {
+    grid-area: identity !important;
     width: 107.78mm !important;
     min-width: 0 !important;
     max-width: 107.78mm !important;
@@ -560,6 +570,7 @@
   }
 
   .resume-qr {
+    grid-area: qr !important;
     align-self: start !important;
   }
 
