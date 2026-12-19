@@ -195,7 +195,7 @@
   flex-direction: column;
   align-items: center;
   justify-self: end;
-  align-self: center;
+  align-self: start;
   width: 23mm;
   min-width: 23mm;
   max-width: 23mm;
@@ -556,6 +556,10 @@
     min-width: 0 !important;
     max-width: 107.78mm !important;
     min-height: 45mm !important;
+  }
+
+  .resume-qr {
+    align-self: start !important;
   }
 
   .resume-qr,
