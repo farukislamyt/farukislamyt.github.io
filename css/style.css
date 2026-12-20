@@ -546,7 +546,7 @@ body { text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; 
 .footer-about { max-width:390px; }
 .footer-brand { display:inline-flex; align-items:center; font:800 22px/1.2 var(--font-head); letter-spacing:-.055em; }
 .footer-brand-mark { color:var(--accent); }
-.footer-description { max-width:360px; margin:15px 0 18px; color:var(--muted); font-size:12px; line-height:1.85; }
+.site-footer .footer-description { max-width:360px; margin:15px 0 18px; color:var(--muted); font-size:12px; line-height:1.85; }
 .footer-location, .footer-contact-link { display:flex; align-items:center; gap:10px; color:var(--muted); font-size:11px; }
 .footer-location svg, .footer-contact-link svg {
   width:16px; height:16px; flex:0 0 16px; fill:none; stroke:var(--accent);
