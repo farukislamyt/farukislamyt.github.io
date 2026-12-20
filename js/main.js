@@ -112,10 +112,12 @@ const initializePortfolio = () => {
 
   // Register the offline cache only on the published HTTPS site.
   if ('serviceWorker' in navigator && location.protocol === 'https:') {
-    window.addEventListener('load', () => {
+    const registerServiceWorker = () => {
       navigator.serviceWorker.register('/sw.js').catch(error =>
         console.warn('Service worker registration failed:', error));
-    });
+    };
+    if (document.readyState === 'complete') registerServiceWorker();
+    else window.addEventListener('load', registerServiceWorker, { once: true });
   }
 
 };
