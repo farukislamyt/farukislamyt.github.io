@@ -5,7 +5,7 @@
   "description": "Resume-based professional portfolio for Faruk Islam — Sr. Executive, Store Operations.",
   "scripts": {
     "dev": "python -m http.server 8000",
-    "build": "echo 'Static portfolio — no build step required'",
+    "build": "python3 build.py",
     "start": "python -m http.server 8000"
   },
   "license": "UNLICENSED",
