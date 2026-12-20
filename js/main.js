@@ -1,5 +1,5 @@
 'use strict';
-(() => {
+const initializePortfolio = () => {
   const root = document.documentElement;
   const themeButton = document.getElementById('theme-toggle');
   const menuButton = document.getElementById('menu-toggle');
@@ -117,4 +117,11 @@
         console.warn('Service worker registration failed:', error));
     });
   }
-})();
+
+};
+
+if (window.siteComponentsReady && typeof window.siteComponentsReady.then === 'function') {
+  window.siteComponentsReady.then(initializePortfolio);
+} else {
+  initializePortfolio();
+}
