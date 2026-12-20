@@ -103,14 +103,14 @@ def main():
             person_json = json.dumps(PERSON, ensure_ascii=False, separators=(",", ":"))
             html = html.replace(
                 "</head>",
-                f'<script type="application/ld+json">{person_json}</script>\\n</head>',
+                f'<script type="application/ld+json">{person_json}</script>\n</head>',
                 1,
             )
         if page == "index.html":
             website_json = json.dumps(WEBSITE, ensure_ascii=False, separators=(",", ":"))
             html = html.replace(
                 "</head>",
-                f'<script type="application/ld+json">{website_json}</script>\\n</head>',
+                f'<script type="application/ld+json">{website_json}</script>\n</head>',
                 1,
             )
 
