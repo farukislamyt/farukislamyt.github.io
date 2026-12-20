@@ -115,8 +115,8 @@ html[data-theme="light"] .moon-icon, html[data-theme="dark"] .sun-icon { display
 .profile-section { padding-top: 112px; padding-bottom: 120px; border-top: 1px solid var(--line); }
 .section-heading { display: grid; grid-template-columns: 1fr 1.3fr; align-items: start; gap: 30px; margin-bottom: 53px; }
 .section-kicker { margin: 10px 0 0; }
-.section-heading h2, .toolkit-intro h2, .opportunity-card h2, .contact-copy h2 { font: 800 clamp(37px,5vw,58px)/1.08 var(--font-head); letter-spacing: -.075em; margin: 0; }
-.section-heading h2 em, .toolkit-intro h2 em, .opportunity-card h2 em, .contact-copy h2 em { color: var(--accent); font-style: normal; }
+.section-heading h1, .section-heading h2, .toolkit-intro h1, .toolkit-intro h2, .opportunity-card h1, .opportunity-card h2, .contact-copy h1, .contact-copy h2 { font: 800 clamp(37px,5vw,58px)/1.08 var(--font-head); letter-spacing: -.075em; margin: 0; }
+.section-heading h1 em, .section-heading h2 em, .toolkit-intro h1 em, .toolkit-intro h2 em, .opportunity-card h1 em, .opportunity-card h2 em, .contact-copy h1 em, .contact-copy h2 em { color: var(--accent); font-style: normal; }
 .profile-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 12%; padding-left: 25%; }
 .lead-paragraph { font: 600 23px/1.5 var(--font-head); letter-spacing: -.045em; margin: 0; }
 .lead-paragraph strong { color: var(--accent); font-weight: 800; }
