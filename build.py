@@ -74,15 +74,15 @@ def main():
         title_match = re.search(r"<title>([^<]+)</title>", html, re.I)
         if not title_match:
             fail(f"{page}: title missing")
-        normalized_title = re.sub(r"\\s+", " ", title_match.group(1)).strip().lower()
+        normalized_title = re.sub(r"\s+", " ", title_match.group(1)).strip().lower()
         if normalized_title in seen_titles:
             fail(f"{page}: duplicate page title")
         seen_titles.add(normalized_title)
         if len(re.sub(r"<[^>]+>", "", title_match.group(1))) > 60:
             print(f"SEO WARNING: {page}: title exceeds 60 characters", file=sys.stderr)
-        if not re.search(r"<h1\\b[^>]*>", html, re.I):
+        if not re.search(r"<h1\b[^>]*>", html, re.I):
             fail(f"{page}: primary H1 heading missing")
-        if len(re.findall(r"<h1\\b", html, re.I)) != 1:
+        if len(re.findall(r"<h1\b", html, re.I)) != 1:
             fail(f"{page}: expected exactly one H1 heading")
         if not re.search(r'<meta name="description" content="[^"]+"', html, re.I):
             fail(f"{page}: meta description missing")
