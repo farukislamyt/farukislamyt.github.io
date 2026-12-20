@@ -65,13 +65,25 @@ def main():
     navigation = (ROOT / "components/navigation.html").read_text(encoding="utf-8")
     footer = (ROOT / "components/footer.html").read_text(encoding="utf-8")
 
+    seen_titles = set()
     for page in PAGES:
         path = OUT / page
         html = path.read_text(encoding="utf-8")
         if 'id="site-header"' not in html or 'id="site-footer"' not in html:
             fail(f"{page}: shared component mount point missing")
-        if not re.search(r"<title>[^<]+</title>", html, re.I):
+        title_match = re.search(r"<title>([^<]+)</title>", html, re.I)
+        if not title_match:
             fail(f"{page}: title missing")
+        normalized_title = re.sub(r"\\s+", " ", title_match.group(1)).strip().lower()
+        if normalized_title in seen_titles:
+            fail(f"{page}: duplicate page title")
+        seen_titles.add(normalized_title)
+        if len(re.sub(r"<[^>]+>", "", title_match.group(1))) > 60:
+            print(f"SEO WARNING: {page}: title exceeds 60 characters", file=sys.stderr)
+        if not re.search(r"<h1\\b[^>]*>", html, re.I):
+            fail(f"{page}: primary H1 heading missing")
+        if len(re.findall(r"<h1\\b", html, re.I)) != 1:
+            fail(f"{page}: expected exactly one H1 heading")
         if not re.search(r'<meta name="description" content="[^"]+"', html, re.I):
             fail(f"{page}: meta description missing")
         if not re.search(r'<link rel="canonical" href="https://farukislamyt\.github\.io/', html, re.I):
