@@ -498,6 +498,15 @@
     print-color-adjust: exact;
   }
 
+  /* Override the legacy print rule in style.css, which hides all body
+     content unless the old resume dialog is open. This page prints
+     the dedicated .resume-sheet articles instead. */
+  #main,
+  #main .resume-page,
+  #main .resume-page * {
+    visibility: visible !important;
+  }
+
   .site-header,
   .site-footer,
   .page-grain,
